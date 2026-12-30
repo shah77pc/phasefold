@@ -4,10 +4,14 @@
 
 Each synthetic trial has two time separated motifs. Each motif contains one A event and one B event; the target says whether their orders agree. Four events appear in every trial.
 
-```text
-motif 1                  motif 2                  target
-A ─── B                  A ─── B                  same order → 1
-A ─── B                  B ─── A                  opposite order → 0
+```mermaid
+flowchart LR
+    subgraph same["Same order → label 1"]
+        S1["Motif 1: A then B"] --> S2["Motif 2: A then B"]
+    end
+    subgraph opposite["Opposite order → label 0"]
+        O1["Motif 1: A then B"] --> O2["Motif 2: B then A"]
+    end
 ```
 
 The motifs begin independently, so the task is to compare *within-motif order* across two windows. Train and validation onsets occupy 12–22 ms and 68–78 ms; test onsets occupy held-out ranges of 34–40 ms and 94–100 ms. The A/B gap remains 4–10 ms in all splits. Trials share the same synthetic generator and task rule, and the slot boundaries are supplied to every representation. [Full protocol and leakage checks](REPORT.md#protocol-and-leakage-controls).
