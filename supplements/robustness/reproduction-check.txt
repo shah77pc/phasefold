@@ -1,0 +1,7 @@
+Clean repeated prepare/test with corrected raw-logit classifier.
+All five seeds and both family choices identical; every fitted weight, train scaling, temperature and validation log-loss score identical.
+Every validation ECE identical; only descriptive validation accuracy rounding metadata may differ.
+All held-out result, summary and paired arrays exactly equal; metrics.csv, summary.csv, paired.csv, SVG byte-identical.
+Original pre-test lock SHA256 3aa7345ffc9db815749c219409497e89c5739efc2a8e7aec89084a235f2f2dd0
+Corrected repeat lock SHA256 1c340193924bfc6b06c350eac200641303d328b0e5c68785b9795e019b347fa5
+SVG XML parsed.

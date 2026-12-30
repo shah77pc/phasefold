@@ -1,0 +1,14 @@
+✔ predeclared new held-out clean supports and independent split IDs (9.236839ms)
+✔ fresh remaps preserve exact count and motif marginals at every perturbation (14.758361ms)
+✔ finite first-memory decay is monotonic, frozen memory factor is one (0.416006ms)
+✔ same feature budget for LIF, analog and controls; finite decay affects only first-context and cross terms (1.859876ms)
+✔ temperature scaling never changes threshold class and calibration chooses only declared grid (13.818973ms)
+✔ count/reset and order-scramble deny label information under matched construction (10.990025ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 204.589853

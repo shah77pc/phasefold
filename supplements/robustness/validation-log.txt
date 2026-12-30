@@ -1,0 +1,6 @@
+Validation lock SHA256 3aa7345ffc9db815749c219409497e89c5739efc2a8e7aec89084a235f2f2dd0
+11 {"lif":{"tau":"frozen","temperature":2,"validationMeanLoss":0.3535538237160908},"analog":{"tau":"frozen","temperature":2,"validationMeanLoss":0.41052874458180033}}
+23 {"lif":{"tau":"frozen","temperature":2,"validationMeanLoss":0.37171403875543596},"analog":{"tau":"frozen","temperature":2,"validationMeanLoss":0.42599337515467894}}
+47 {"lif":{"tau":"frozen","temperature":2,"validationMeanLoss":0.3676511089673008},"analog":{"tau":"frozen","temperature":2,"validationMeanLoss":0.39552271042787945}}
+71 {"lif":{"tau":"frozen","temperature":2,"validationMeanLoss":0.3668284976250603},"analog":{"tau":"frozen","temperature":2,"validationMeanLoss":0.4097486384978083}}
+97 {"lif":{"tau":"frozen","temperature":2,"validationMeanLoss":0.383681014246687},"analog":{"tau":"frozen","temperature":2,"validationMeanLoss":0.43628037536886977}}
