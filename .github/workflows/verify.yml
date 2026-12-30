@@ -1,0 +1,36 @@
+name: Verify Phasefold
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test-and-reproduce:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Check out source
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Set up Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '24'
+      - name: Test original benchmark
+        run: node --test experiment.test.mjs
+      - name: Test robustness supplement
+        working-directory: supplements/robustness
+        run: node --test phasefold.test.mjs
+      - name: Verify committed file checksums
+        run: sha256sum -c SHA256SUMS.txt
+      - name: Reproduce original measurement files
+        run: |
+          node experiment.mjs "$RUNNER_TEMP/phasefold-artifacts"
+          for file in results.json metrics.csv summary.csv synthetic-fx-events.csv; do
+            cmp "artifacts/$file" "$RUNNER_TEMP/phasefold-artifacts/$file"
+          done
