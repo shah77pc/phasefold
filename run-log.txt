@@ -1,0 +1,5 @@
+heldout-clean lif-context=100.00% lif-reset=50.00% leaky-context=100.00% count-only=50.00% absolute-bin=100.00% relative-order-oracle=100.00%
+phase-shift lif-context=100.00% lif-reset=50.00% leaky-context=100.00% count-only=50.00% absolute-bin=100.00% relative-order-oracle=100.00%
+jitter-4 lif-context=79.06% lif-reset=50.00% leaky-context=90.51% count-only=50.00% absolute-bin=86.09% relative-order-oracle=90.63%
+jitter-10 lif-context=54.06% lif-reset=50.00% leaky-context=66.95% count-only=50.00% absolute-bin=64.61% relative-order-oracle=66.76%
+order-scramble lif-context=50.00% lif-reset=50.00% leaky-context=50.00% count-only=50.00% absolute-bin=50.00% relative-order-oracle=50.00%

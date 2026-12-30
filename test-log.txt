@@ -1,0 +1,17 @@
+✔ factorial generator is deterministic with exact balanced counts and matched motif marginals (11.807128ms)
+✔ all perturbations preserve counts, per-label motif marginals, identity and bounds (48.625051ms)
+✔ independent phase translations preserve order and stationary coincidence features (4.712456ms)
+✔ motif bank encodes order, not absolute time; simultaneous event is ambiguous (0.347263ms)
+✔ count/reset controls cannot identify relational label and all readouts match parameter size (211.601134ms)
+✔ order scramble yields exactly chance for any deterministic fitted readout (40.075709ms)
+✔ intentional motif marginal leak is rejected (0.863859ms)
+✔ synthetic FX mapping uses four quote events per trial with positive spread and no price forecast (3.713173ms)
+✔ summary reports actual sample means and sample SD without forced positive result (0.68515ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 546.400211

@@ -1,0 +1,4897 @@
+{
+  "schemaVersion": 1,
+  "experiment": "phase-relational-spike-code",
+  "config": {
+    "timelineMs": 128,
+    "boundaryMs": 64,
+    "trainBlocks": 256,
+    "validationBlocks": 64,
+    "testBlocks": 128,
+    "trainOnsets": [
+      [
+        12,
+        22
+      ],
+      [
+        68,
+        78
+      ]
+    ],
+    "heldoutOnsets": [
+      [
+        34,
+        40
+      ],
+      [
+        94,
+        100
+      ]
+    ],
+    "gapMs": [
+      4,
+      10
+    ],
+    "features": 8,
+    "epochs": 300,
+    "learningRate": 0.25,
+    "l2": 0.001,
+    "threshold": 0.9,
+    "eligibilityTauMs": 10,
+    "membraneTauMs": 3,
+    "seeds": [
+      11,
+      23,
+      47,
+      71,
+      97
+    ]
+  },
+  "evidence": "Five deterministic seeds; readouts trained only on synthetic clean train sets",
+  "limitations": [
+    "No biological recording or physiology validation",
+    "Fixed designed motif circuit and eight-feature readouts, not learned spiking representation",
+    "Held-out onset ranges do not establish generalization beyond this artificial generator",
+    "FX event example is synthetic ordering classification only; no returns or trading predictions"
+  ],
+  "seedMetrics": [
+    {
+      "seed": 11,
+      "model": "lif-context",
+      "condition": "validation",
+      "n": 256,
+      "accuracy": 1,
+      "logLoss": 0.011843695777942942,
+      "confusion": [
+        [
+          128,
+          0
+        ],
+        [
+          0,
+          128
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 11,
+      "model": "lif-reset",
+      "condition": "validation",
+      "n": 256,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599466,
+      "confusion": [
+        [
+          0,
+          128
+        ],
+        [
+          0,
+          128
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 11,
+      "model": "leaky-context",
+      "condition": "validation",
+      "n": 256,
+      "accuracy": 1,
+      "logLoss": 0.018481166301471723,
+      "confusion": [
+        [
+          128,
+          0
+        ],
+        [
+          0,
+          128
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 11,
+      "model": "count-only",
+      "condition": "validation",
+      "n": 256,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599466,
+      "confusion": [
+        [
+          0,
+          128
+        ],
+        [
+          0,
+          128
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 11,
+      "model": "absolute-bin",
+      "condition": "validation",
+      "n": 256,
+      "accuracy": 1,
+      "logLoss": 0.6260214591530123,
+      "confusion": [
+        [
+          128,
+          0
+        ],
+        [
+          0,
+          128
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 11,
+      "model": "relative-order-oracle",
+      "condition": "validation",
+      "n": 256,
+      "accuracy": 1,
+      "logLoss": 0.010050335853501438,
+      "confusion": [
+        [
+          128,
+          0
+        ],
+        [
+          0,
+          128
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 11,
+      "model": "lif-context",
+      "condition": "heldout-clean",
+      "n": 512,
+      "accuracy": 1,
+      "logLoss": 0.011843695777942862,
+      "confusion": [
+        [
+          256,
+          0
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 11,
+      "model": "lif-reset",
+      "condition": "heldout-clean",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599468,
+      "confusion": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 11,
+      "model": "leaky-context",
+      "condition": "heldout-clean",
+      "n": 512,
+      "accuracy": 1,
+      "logLoss": 0.020967600411495816,
+      "confusion": [
+        [
+          256,
+          0
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 11,
+      "model": "count-only",
+      "condition": "heldout-clean",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599468,
+      "confusion": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 11,
+      "model": "absolute-bin",
+      "condition": "heldout-clean",
+      "n": 512,
+      "accuracy": 1,
+      "logLoss": 0.6195586177539614,
+      "confusion": [
+        [
+          256,
+          0
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 11,
+      "model": "relative-order-oracle",
+      "condition": "heldout-clean",
+      "n": 512,
+      "accuracy": 1,
+      "logLoss": 0.010050335853501404,
+      "confusion": [
+        [
+          256,
+          0
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 11,
+      "model": "lif-context",
+      "condition": "phase-shift",
+      "n": 512,
+      "accuracy": 1,
+      "logLoss": 0.011843695777942862,
+      "confusion": [
+        [
+          256,
+          0
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 11,
+      "model": "lif-reset",
+      "condition": "phase-shift",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599468,
+      "confusion": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 11,
+      "model": "leaky-context",
+      "condition": "phase-shift",
+      "n": 512,
+      "accuracy": 1,
+      "logLoss": 0.020967600411495816,
+      "confusion": [
+        [
+          256,
+          0
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 11,
+      "model": "count-only",
+      "condition": "phase-shift",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599468,
+      "confusion": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 11,
+      "model": "absolute-bin",
+      "condition": "phase-shift",
+      "n": 512,
+      "accuracy": 1,
+      "logLoss": 0.6236711913648988,
+      "confusion": [
+        [
+          256,
+          0
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 11,
+      "model": "relative-order-oracle",
+      "condition": "phase-shift",
+      "n": 512,
+      "accuracy": 1,
+      "logLoss": 0.010050335853501404,
+      "confusion": [
+        [
+          256,
+          0
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 11,
+      "model": "lif-context",
+      "condition": "jitter-4",
+      "n": 512,
+      "accuracy": 0.814453125,
+      "logLoss": 0.41710910865838413,
+      "confusion": [
+        [
+          246,
+          10
+        ],
+        [
+          85,
+          171
+        ]
+      ],
+      "oracleTouchedTie": 0.03125,
+      "oracleOrderAgreement": 0.904296875
+    },
+    {
+      "seed": 11,
+      "model": "lif-reset",
+      "condition": "jitter-4",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599468,
+      "confusion": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0.03125,
+      "oracleOrderAgreement": 0.904296875
+    },
+    {
+      "seed": 11,
+      "model": "leaky-context",
+      "condition": "jitter-4",
+      "n": 512,
+      "accuracy": 0.919921875,
+      "logLoss": 0.5355578331299881,
+      "confusion": [
+        [
+          231,
+          25
+        ],
+        [
+          16,
+          240
+        ]
+      ],
+      "oracleTouchedTie": 0.03125,
+      "oracleOrderAgreement": 0.904296875
+    },
+    {
+      "seed": 11,
+      "model": "count-only",
+      "condition": "jitter-4",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599468,
+      "confusion": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0.03125,
+      "oracleOrderAgreement": 0.904296875
+    },
+    {
+      "seed": 11,
+      "model": "absolute-bin",
+      "condition": "jitter-4",
+      "n": 512,
+      "accuracy": 0.876953125,
+      "logLoss": 0.6243520770406259,
+      "confusion": [
+        [
+          196,
+          60
+        ],
+        [
+          3,
+          253
+        ]
+      ],
+      "oracleTouchedTie": 0.03125,
+      "oracleOrderAgreement": 0.904296875
+    },
+    {
+      "seed": 11,
+      "model": "relative-order-oracle",
+      "condition": "jitter-4",
+      "n": 512,
+      "accuracy": 0.919921875,
+      "logLoss": 0.32756694634128347,
+      "confusion": [
+        [
+          231,
+          25
+        ],
+        [
+          16,
+          240
+        ]
+      ],
+      "oracleTouchedTie": 0.03125,
+      "oracleOrderAgreement": 0.904296875
+    },
+    {
+      "seed": 11,
+      "model": "lif-context",
+      "condition": "jitter-10",
+      "n": 512,
+      "accuracy": 0.52734375,
+      "logLoss": 1.247666994803947,
+      "confusion": [
+        [
+          210,
+          46
+        ],
+        [
+          196,
+          60
+        ]
+      ],
+      "oracleTouchedTie": 0.0703125,
+      "oracleOrderAgreement": 0.62109375
+    },
+    {
+      "seed": 11,
+      "model": "lif-reset",
+      "condition": "jitter-10",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599468,
+      "confusion": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0.0703125,
+      "oracleOrderAgreement": 0.62109375
+    },
+    {
+      "seed": 11,
+      "model": "leaky-context",
+      "condition": "jitter-10",
+      "n": 512,
+      "accuracy": 0.65625,
+      "logLoss": 1.6146222504240393,
+      "confusion": [
+        [
+          158,
+          98
+        ],
+        [
+          78,
+          178
+        ]
+      ],
+      "oracleTouchedTie": 0.0703125,
+      "oracleOrderAgreement": 0.62109375
+    },
+    {
+      "seed": 11,
+      "model": "count-only",
+      "condition": "jitter-10",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599468,
+      "confusion": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0.0703125,
+      "oracleOrderAgreement": 0.62109375
+    },
+    {
+      "seed": 11,
+      "model": "absolute-bin",
+      "condition": "jitter-10",
+      "n": 512,
+      "accuracy": 0.646484375,
+      "logLoss": 0.6361542466655725,
+      "confusion": [
+        [
+          138,
+          118
+        ],
+        [
+          63,
+          193
+        ]
+      ],
+      "oracleTouchedTie": 0.0703125,
+      "oracleOrderAgreement": 0.62109375
+    },
+    {
+      "seed": 11,
+      "model": "relative-order-oracle",
+      "condition": "jitter-10",
+      "n": 512,
+      "accuracy": 0.65625,
+      "logLoss": 1.4761058489993975,
+      "confusion": [
+        [
+          158,
+          98
+        ],
+        [
+          78,
+          178
+        ]
+      ],
+      "oracleTouchedTie": 0.0703125,
+      "oracleOrderAgreement": 0.62109375
+    },
+    {
+      "seed": 11,
+      "model": "lif-context",
+      "condition": "order-scramble",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 2.226859626892798,
+      "confusion": [
+        [
+          122,
+          134
+        ],
+        [
+          122,
+          134
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 0.5
+    },
+    {
+      "seed": 11,
+      "model": "lif-reset",
+      "condition": "order-scramble",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599468,
+      "confusion": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 0.5
+    },
+    {
+      "seed": 11,
+      "model": "leaky-context",
+      "condition": "order-scramble",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 2.2195783032964522,
+      "confusion": [
+        [
+          122,
+          134
+        ],
+        [
+          122,
+          134
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 0.5
+    },
+    {
+      "seed": 11,
+      "model": "count-only",
+      "condition": "order-scramble",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599468,
+      "confusion": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 0.5
+    },
+    {
+      "seed": 11,
+      "model": "absolute-bin",
+      "condition": "order-scramble",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6968223064282767,
+      "confusion": [
+        [
+          122,
+          134
+        ],
+        [
+          122,
+          134
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 0.5
+    },
+    {
+      "seed": 11,
+      "model": "relative-order-oracle",
+      "condition": "order-scramble",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 2.3076102609207965,
+      "confusion": [
+        [
+          122,
+          134
+        ],
+        [
+          122,
+          134
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 0.5
+    },
+    {
+      "seed": 23,
+      "model": "lif-context",
+      "condition": "validation",
+      "n": 256,
+      "accuracy": 1,
+      "logLoss": 0.011843695777942942,
+      "confusion": [
+        [
+          128,
+          0
+        ],
+        [
+          0,
+          128
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 23,
+      "model": "lif-reset",
+      "condition": "validation",
+      "n": 256,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599466,
+      "confusion": [
+        [
+          0,
+          128
+        ],
+        [
+          0,
+          128
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 23,
+      "model": "leaky-context",
+      "condition": "validation",
+      "n": 256,
+      "accuracy": 1,
+      "logLoss": 0.021015224453286165,
+      "confusion": [
+        [
+          128,
+          0
+        ],
+        [
+          0,
+          128
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 23,
+      "model": "count-only",
+      "condition": "validation",
+      "n": 256,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599466,
+      "confusion": [
+        [
+          0,
+          128
+        ],
+        [
+          0,
+          128
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 23,
+      "model": "absolute-bin",
+      "condition": "validation",
+      "n": 256,
+      "accuracy": 1,
+      "logLoss": 0.6333134560672681,
+      "confusion": [
+        [
+          128,
+          0
+        ],
+        [
+          0,
+          128
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 23,
+      "model": "relative-order-oracle",
+      "condition": "validation",
+      "n": 256,
+      "accuracy": 1,
+      "logLoss": 0.010050335853501438,
+      "confusion": [
+        [
+          128,
+          0
+        ],
+        [
+          0,
+          128
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 23,
+      "model": "lif-context",
+      "condition": "heldout-clean",
+      "n": 512,
+      "accuracy": 1,
+      "logLoss": 0.011843695777942862,
+      "confusion": [
+        [
+          256,
+          0
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 23,
+      "model": "lif-reset",
+      "condition": "heldout-clean",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599468,
+      "confusion": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 23,
+      "model": "leaky-context",
+      "condition": "heldout-clean",
+      "n": 512,
+      "accuracy": 1,
+      "logLoss": 0.022692497946111966,
+      "confusion": [
+        [
+          256,
+          0
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 23,
+      "model": "count-only",
+      "condition": "heldout-clean",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599468,
+      "confusion": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 23,
+      "model": "absolute-bin",
+      "condition": "heldout-clean",
+      "n": 512,
+      "accuracy": 1,
+      "logLoss": 0.6250439965112298,
+      "confusion": [
+        [
+          256,
+          0
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 23,
+      "model": "relative-order-oracle",
+      "condition": "heldout-clean",
+      "n": 512,
+      "accuracy": 1,
+      "logLoss": 0.010050335853501404,
+      "confusion": [
+        [
+          256,
+          0
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 23,
+      "model": "lif-context",
+      "condition": "phase-shift",
+      "n": 512,
+      "accuracy": 1,
+      "logLoss": 0.011843695777942862,
+      "confusion": [
+        [
+          256,
+          0
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 23,
+      "model": "lif-reset",
+      "condition": "phase-shift",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599468,
+      "confusion": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 23,
+      "model": "leaky-context",
+      "condition": "phase-shift",
+      "n": 512,
+      "accuracy": 1,
+      "logLoss": 0.022692497946111966,
+      "confusion": [
+        [
+          256,
+          0
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 23,
+      "model": "count-only",
+      "condition": "phase-shift",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599468,
+      "confusion": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 23,
+      "model": "absolute-bin",
+      "condition": "phase-shift",
+      "n": 512,
+      "accuracy": 1,
+      "logLoss": 0.6276232932270062,
+      "confusion": [
+        [
+          256,
+          0
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 23,
+      "model": "relative-order-oracle",
+      "condition": "phase-shift",
+      "n": 512,
+      "accuracy": 1,
+      "logLoss": 0.010050335853501404,
+      "confusion": [
+        [
+          256,
+          0
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 23,
+      "model": "lif-context",
+      "condition": "jitter-4",
+      "n": 512,
+      "accuracy": 0.78125,
+      "logLoss": 0.4696736533068917,
+      "confusion": [
+        [
+          243,
+          13
+        ],
+        [
+          99,
+          157
+        ]
+      ],
+      "oracleTouchedTie": 0.044921875,
+      "oracleOrderAgreement": 0.8828125
+    },
+    {
+      "seed": 23,
+      "model": "lif-reset",
+      "condition": "jitter-4",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599468,
+      "confusion": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0.044921875,
+      "oracleOrderAgreement": 0.8828125
+    },
+    {
+      "seed": 23,
+      "model": "leaky-context",
+      "condition": "jitter-4",
+      "n": 512,
+      "accuracy": 0.900390625,
+      "logLoss": 0.5486954131427025,
+      "confusion": [
+        [
+          224,
+          32
+        ],
+        [
+          19,
+          237
+        ]
+      ],
+      "oracleTouchedTie": 0.044921875,
+      "oracleOrderAgreement": 0.8828125
+    },
+    {
+      "seed": 23,
+      "model": "count-only",
+      "condition": "jitter-4",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599468,
+      "confusion": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0.044921875,
+      "oracleOrderAgreement": 0.8828125
+    },
+    {
+      "seed": 23,
+      "model": "absolute-bin",
+      "condition": "jitter-4",
+      "n": 512,
+      "accuracy": 0.875,
+      "logLoss": 0.6285151540298287,
+      "confusion": [
+        [
+          198,
+          58
+        ],
+        [
+          6,
+          250
+        ]
+      ],
+      "oracleTouchedTie": 0.044921875,
+      "oracleOrderAgreement": 0.8828125
+    },
+    {
+      "seed": 23,
+      "model": "relative-order-oracle",
+      "condition": "jitter-4",
+      "n": 512,
+      "accuracy": 0.90625,
+      "logLoss": 0.3728055348441792,
+      "confusion": [
+        [
+          224,
+          32
+        ],
+        [
+          16,
+          240
+        ]
+      ],
+      "oracleTouchedTie": 0.044921875,
+      "oracleOrderAgreement": 0.8828125
+    },
+    {
+      "seed": 23,
+      "model": "lif-context",
+      "condition": "jitter-10",
+      "n": 512,
+      "accuracy": 0.60546875,
+      "logLoss": 0.8836036535053344,
+      "confusion": [
+        [
+          227,
+          29
+        ],
+        [
+          173,
+          83
+        ]
+      ],
+      "oracleTouchedTie": 0.076171875,
+      "oracleOrderAgreement": 0.6875
+    },
+    {
+      "seed": 23,
+      "model": "lif-reset",
+      "condition": "jitter-10",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599468,
+      "confusion": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0.076171875,
+      "oracleOrderAgreement": 0.6875
+    },
+    {
+      "seed": 23,
+      "model": "leaky-context",
+      "condition": "jitter-10",
+      "n": 512,
+      "accuracy": 0.734375,
+      "logLoss": 1.1256296884548982,
+      "confusion": [
+        [
+          183,
+          73
+        ],
+        [
+          63,
+          193
+        ]
+      ],
+      "oracleTouchedTie": 0.076171875,
+      "oracleOrderAgreement": 0.6875
+    },
+    {
+      "seed": 23,
+      "model": "count-only",
+      "condition": "jitter-10",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599468,
+      "confusion": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0.076171875,
+      "oracleOrderAgreement": 0.6875
+    },
+    {
+      "seed": 23,
+      "model": "absolute-bin",
+      "condition": "jitter-10",
+      "n": 512,
+      "accuracy": 0.69140625,
+      "logLoss": 0.6393362724439324,
+      "confusion": [
+        [
+          144,
+          112
+        ],
+        [
+          46,
+          210
+        ]
+      ],
+      "oracleTouchedTie": 0.076171875,
+      "oracleOrderAgreement": 0.6875
+    },
+    {
+      "seed": 23,
+      "model": "relative-order-oracle",
+      "condition": "jitter-10",
+      "n": 512,
+      "accuracy": 0.7265625,
+      "logLoss": 1.1480391616539662,
+      "confusion": [
+        [
+          178,
+          78
+        ],
+        [
+          62,
+          194
+        ]
+      ],
+      "oracleTouchedTie": 0.076171875,
+      "oracleOrderAgreement": 0.6875
+    },
+    {
+      "seed": 23,
+      "model": "lif-context",
+      "condition": "order-scramble",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 2.226859626892798,
+      "confusion": [
+        [
+          138,
+          118
+        ],
+        [
+          138,
+          118
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 0.5
+    },
+    {
+      "seed": 23,
+      "model": "lif-reset",
+      "condition": "order-scramble",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599468,
+      "confusion": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 0.5
+    },
+    {
+      "seed": 23,
+      "model": "leaky-context",
+      "condition": "order-scramble",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 2.1773570043998087,
+      "confusion": [
+        [
+          138,
+          118
+        ],
+        [
+          138,
+          118
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 0.5
+    },
+    {
+      "seed": 23,
+      "model": "count-only",
+      "condition": "order-scramble",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599468,
+      "confusion": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 0.5
+    },
+    {
+      "seed": 23,
+      "model": "absolute-bin",
+      "condition": "order-scramble",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6964789376647738,
+      "confusion": [
+        [
+          138,
+          118
+        ],
+        [
+          138,
+          118
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 0.5
+    },
+    {
+      "seed": 23,
+      "model": "relative-order-oracle",
+      "condition": "order-scramble",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 2.3076102609207965,
+      "confusion": [
+        [
+          138,
+          118
+        ],
+        [
+          138,
+          118
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 0.5
+    },
+    {
+      "seed": 47,
+      "model": "lif-context",
+      "condition": "validation",
+      "n": 256,
+      "accuracy": 1,
+      "logLoss": 0.011843695777942942,
+      "confusion": [
+        [
+          128,
+          0
+        ],
+        [
+          0,
+          128
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 47,
+      "model": "lif-reset",
+      "condition": "validation",
+      "n": 256,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599466,
+      "confusion": [
+        [
+          0,
+          128
+        ],
+        [
+          0,
+          128
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 47,
+      "model": "leaky-context",
+      "condition": "validation",
+      "n": 256,
+      "accuracy": 1,
+      "logLoss": 0.019607226231313352,
+      "confusion": [
+        [
+          128,
+          0
+        ],
+        [
+          0,
+          128
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 47,
+      "model": "count-only",
+      "condition": "validation",
+      "n": 256,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599466,
+      "confusion": [
+        [
+          0,
+          128
+        ],
+        [
+          0,
+          128
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 47,
+      "model": "absolute-bin",
+      "condition": "validation",
+      "n": 256,
+      "accuracy": 1,
+      "logLoss": 0.6294494822022515,
+      "confusion": [
+        [
+          128,
+          0
+        ],
+        [
+          0,
+          128
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 47,
+      "model": "relative-order-oracle",
+      "condition": "validation",
+      "n": 256,
+      "accuracy": 1,
+      "logLoss": 0.010050335853501438,
+      "confusion": [
+        [
+          128,
+          0
+        ],
+        [
+          0,
+          128
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 47,
+      "model": "lif-context",
+      "condition": "heldout-clean",
+      "n": 512,
+      "accuracy": 1,
+      "logLoss": 0.011843695777942862,
+      "confusion": [
+        [
+          256,
+          0
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 47,
+      "model": "lif-reset",
+      "condition": "heldout-clean",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599468,
+      "confusion": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 47,
+      "model": "leaky-context",
+      "condition": "heldout-clean",
+      "n": 512,
+      "accuracy": 1,
+      "logLoss": 0.017650203769337482,
+      "confusion": [
+        [
+          256,
+          0
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 47,
+      "model": "count-only",
+      "condition": "heldout-clean",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599468,
+      "confusion": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 47,
+      "model": "absolute-bin",
+      "condition": "heldout-clean",
+      "n": 512,
+      "accuracy": 1,
+      "logLoss": 0.6295413907240892,
+      "confusion": [
+        [
+          256,
+          0
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 47,
+      "model": "relative-order-oracle",
+      "condition": "heldout-clean",
+      "n": 512,
+      "accuracy": 1,
+      "logLoss": 0.010050335853501404,
+      "confusion": [
+        [
+          256,
+          0
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 47,
+      "model": "lif-context",
+      "condition": "phase-shift",
+      "n": 512,
+      "accuracy": 1,
+      "logLoss": 0.011843695777942862,
+      "confusion": [
+        [
+          256,
+          0
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 47,
+      "model": "lif-reset",
+      "condition": "phase-shift",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599468,
+      "confusion": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 47,
+      "model": "leaky-context",
+      "condition": "phase-shift",
+      "n": 512,
+      "accuracy": 1,
+      "logLoss": 0.017650203769337482,
+      "confusion": [
+        [
+          256,
+          0
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 47,
+      "model": "count-only",
+      "condition": "phase-shift",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599468,
+      "confusion": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 47,
+      "model": "absolute-bin",
+      "condition": "phase-shift",
+      "n": 512,
+      "accuracy": 1,
+      "logLoss": 0.6271103758685044,
+      "confusion": [
+        [
+          256,
+          0
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 47,
+      "model": "relative-order-oracle",
+      "condition": "phase-shift",
+      "n": 512,
+      "accuracy": 1,
+      "logLoss": 0.010050335853501404,
+      "confusion": [
+        [
+          256,
+          0
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 47,
+      "model": "lif-context",
+      "condition": "jitter-4",
+      "n": 512,
+      "accuracy": 0.759765625,
+      "logLoss": 0.5728402349778128,
+      "confusion": [
+        [
+          236,
+          20
+        ],
+        [
+          103,
+          153
+        ]
+      ],
+      "oracleTouchedTie": 0.0625,
+      "oracleOrderAgreement": 0.853515625
+    },
+    {
+      "seed": 47,
+      "model": "lif-reset",
+      "condition": "jitter-4",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599468,
+      "confusion": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0.0625,
+      "oracleOrderAgreement": 0.853515625
+    },
+    {
+      "seed": 47,
+      "model": "leaky-context",
+      "condition": "jitter-4",
+      "n": 512,
+      "accuracy": 0.884765625,
+      "logLoss": 0.6923222141028114,
+      "confusion": [
+        [
+          220,
+          36
+        ],
+        [
+          23,
+          233
+        ]
+      ],
+      "oracleTouchedTie": 0.0625,
+      "oracleOrderAgreement": 0.853515625
+    },
+    {
+      "seed": 47,
+      "model": "count-only",
+      "condition": "jitter-4",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599468,
+      "confusion": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0.0625,
+      "oracleOrderAgreement": 0.853515625
+    },
+    {
+      "seed": 47,
+      "model": "absolute-bin",
+      "condition": "jitter-4",
+      "n": 512,
+      "accuracy": 0.828125,
+      "logLoss": 0.6314058707580461,
+      "confusion": [
+        [
+          222,
+          34
+        ],
+        [
+          54,
+          202
+        ]
+      ],
+      "oracleTouchedTie": 0.0625,
+      "oracleOrderAgreement": 0.853515625
+    },
+    {
+      "seed": 47,
+      "model": "relative-order-oracle",
+      "condition": "jitter-4",
+      "n": 512,
+      "accuracy": 0.884765625,
+      "logLoss": 0.4386621573112986,
+      "confusion": [
+        [
+          218,
+          38
+        ],
+        [
+          21,
+          235
+        ]
+      ],
+      "oracleTouchedTie": 0.0625,
+      "oracleOrderAgreement": 0.853515625
+    },
+    {
+      "seed": 47,
+      "model": "lif-context",
+      "condition": "jitter-10",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 1.3388514479878888,
+      "confusion": [
+        [
+          201,
+          55
+        ],
+        [
+          201,
+          55
+        ]
+      ],
+      "oracleTouchedTie": 0.0625,
+      "oracleOrderAgreement": 0.591796875
+    },
+    {
+      "seed": 47,
+      "model": "lif-reset",
+      "condition": "jitter-10",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599468,
+      "confusion": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0.0625,
+      "oracleOrderAgreement": 0.591796875
+    },
+    {
+      "seed": 47,
+      "model": "leaky-context",
+      "condition": "jitter-10",
+      "n": 512,
+      "accuracy": 0.625,
+      "logLoss": 1.8037522541168587,
+      "confusion": [
+        [
+          151,
+          105
+        ],
+        [
+          87,
+          169
+        ]
+      ],
+      "oracleTouchedTie": 0.0625,
+      "oracleOrderAgreement": 0.591796875
+    },
+    {
+      "seed": 47,
+      "model": "count-only",
+      "condition": "jitter-10",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599468,
+      "confusion": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0.0625,
+      "oracleOrderAgreement": 0.591796875
+    },
+    {
+      "seed": 47,
+      "model": "absolute-bin",
+      "condition": "jitter-10",
+      "n": 512,
+      "accuracy": 0.634765625,
+      "logLoss": 0.6394160492196456,
+      "confusion": [
+        [
+          173,
+          83
+        ],
+        [
+          104,
+          152
+        ]
+      ],
+      "oracleTouchedTie": 0.0625,
+      "oracleOrderAgreement": 0.591796875
+    },
+    {
+      "seed": 47,
+      "model": "relative-order-oracle",
+      "condition": "jitter-10",
+      "n": 512,
+      "accuracy": 0.623046875,
+      "logLoss": 1.6412911805887165,
+      "confusion": [
+        [
+          149,
+          107
+        ],
+        [
+          86,
+          170
+        ]
+      ],
+      "oracleTouchedTie": 0.0625,
+      "oracleOrderAgreement": 0.591796875
+    },
+    {
+      "seed": 47,
+      "model": "lif-context",
+      "condition": "order-scramble",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 2.2268596268927974,
+      "confusion": [
+        [
+          126,
+          130
+        ],
+        [
+          126,
+          130
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 0.5
+    },
+    {
+      "seed": 47,
+      "model": "lif-reset",
+      "condition": "order-scramble",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599468,
+      "confusion": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 0.5
+    },
+    {
+      "seed": 47,
+      "model": "leaky-context",
+      "condition": "order-scramble",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 2.348347325901861,
+      "confusion": [
+        [
+          126,
+          130
+        ],
+        [
+          126,
+          130
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 0.5
+    },
+    {
+      "seed": 47,
+      "model": "count-only",
+      "condition": "order-scramble",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599468,
+      "confusion": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 0.5
+    },
+    {
+      "seed": 47,
+      "model": "absolute-bin",
+      "condition": "order-scramble",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6960303551639082,
+      "confusion": [
+        [
+          126,
+          130
+        ],
+        [
+          126,
+          130
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 0.5
+    },
+    {
+      "seed": 47,
+      "model": "relative-order-oracle",
+      "condition": "order-scramble",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 2.3076102609207965,
+      "confusion": [
+        [
+          126,
+          130
+        ],
+        [
+          126,
+          130
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 0.5
+    },
+    {
+      "seed": 71,
+      "model": "lif-context",
+      "condition": "validation",
+      "n": 256,
+      "accuracy": 1,
+      "logLoss": 0.011843695777942942,
+      "confusion": [
+        [
+          128,
+          0
+        ],
+        [
+          0,
+          128
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 71,
+      "model": "lif-reset",
+      "condition": "validation",
+      "n": 256,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599466,
+      "confusion": [
+        [
+          0,
+          128
+        ],
+        [
+          0,
+          128
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 71,
+      "model": "leaky-context",
+      "condition": "validation",
+      "n": 256,
+      "accuracy": 1,
+      "logLoss": 0.02303674324057285,
+      "confusion": [
+        [
+          128,
+          0
+        ],
+        [
+          0,
+          128
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 71,
+      "model": "count-only",
+      "condition": "validation",
+      "n": 256,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599466,
+      "confusion": [
+        [
+          0,
+          128
+        ],
+        [
+          0,
+          128
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 71,
+      "model": "absolute-bin",
+      "condition": "validation",
+      "n": 256,
+      "accuracy": 1,
+      "logLoss": 0.6309431703951489,
+      "confusion": [
+        [
+          128,
+          0
+        ],
+        [
+          0,
+          128
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 71,
+      "model": "relative-order-oracle",
+      "condition": "validation",
+      "n": 256,
+      "accuracy": 1,
+      "logLoss": 0.010050335853501438,
+      "confusion": [
+        [
+          128,
+          0
+        ],
+        [
+          0,
+          128
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 71,
+      "model": "lif-context",
+      "condition": "heldout-clean",
+      "n": 512,
+      "accuracy": 1,
+      "logLoss": 0.011843695777942862,
+      "confusion": [
+        [
+          256,
+          0
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 71,
+      "model": "lif-reset",
+      "condition": "heldout-clean",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599468,
+      "confusion": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 71,
+      "model": "leaky-context",
+      "condition": "heldout-clean",
+      "n": 512,
+      "accuracy": 1,
+      "logLoss": 0.021018236464885928,
+      "confusion": [
+        [
+          256,
+          0
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 71,
+      "model": "count-only",
+      "condition": "heldout-clean",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599468,
+      "confusion": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 71,
+      "model": "absolute-bin",
+      "condition": "heldout-clean",
+      "n": 512,
+      "accuracy": 1,
+      "logLoss": 0.6292796097912501,
+      "confusion": [
+        [
+          256,
+          0
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 71,
+      "model": "relative-order-oracle",
+      "condition": "heldout-clean",
+      "n": 512,
+      "accuracy": 1,
+      "logLoss": 0.010050335853501404,
+      "confusion": [
+        [
+          256,
+          0
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 71,
+      "model": "lif-context",
+      "condition": "phase-shift",
+      "n": 512,
+      "accuracy": 1,
+      "logLoss": 0.011843695777942862,
+      "confusion": [
+        [
+          256,
+          0
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 71,
+      "model": "lif-reset",
+      "condition": "phase-shift",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599468,
+      "confusion": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 71,
+      "model": "leaky-context",
+      "condition": "phase-shift",
+      "n": 512,
+      "accuracy": 1,
+      "logLoss": 0.021018236464885928,
+      "confusion": [
+        [
+          256,
+          0
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 71,
+      "model": "count-only",
+      "condition": "phase-shift",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599468,
+      "confusion": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 71,
+      "model": "absolute-bin",
+      "condition": "phase-shift",
+      "n": 512,
+      "accuracy": 1,
+      "logLoss": 0.6332721394319665,
+      "confusion": [
+        [
+          256,
+          0
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 71,
+      "model": "relative-order-oracle",
+      "condition": "phase-shift",
+      "n": 512,
+      "accuracy": 1,
+      "logLoss": 0.010050335853501404,
+      "confusion": [
+        [
+          256,
+          0
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 71,
+      "model": "lif-context",
+      "condition": "jitter-4",
+      "n": 512,
+      "accuracy": 0.78515625,
+      "logLoss": 0.4969676327868999,
+      "confusion": [
+        [
+          240,
+          16
+        ],
+        [
+          94,
+          162
+        ]
+      ],
+      "oracleTouchedTie": 0.0546875,
+      "oracleOrderAgreement": 0.869140625
+    },
+    {
+      "seed": 71,
+      "model": "lif-reset",
+      "condition": "jitter-4",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599468,
+      "confusion": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0.0546875,
+      "oracleOrderAgreement": 0.869140625
+    },
+    {
+      "seed": 71,
+      "model": "leaky-context",
+      "condition": "jitter-4",
+      "n": 512,
+      "accuracy": 0.896484375,
+      "logLoss": 0.6223843192162465,
+      "confusion": [
+        [
+          222,
+          34
+        ],
+        [
+          19,
+          237
+        ]
+      ],
+      "oracleTouchedTie": 0.0546875,
+      "oracleOrderAgreement": 0.869140625
+    },
+    {
+      "seed": 71,
+      "model": "count-only",
+      "condition": "jitter-4",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599468,
+      "confusion": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0.0546875,
+      "oracleOrderAgreement": 0.869140625
+    },
+    {
+      "seed": 71,
+      "model": "absolute-bin",
+      "condition": "jitter-4",
+      "n": 512,
+      "accuracy": 0.849609375,
+      "logLoss": 0.6313590869081425,
+      "confusion": [
+        [
+          225,
+          31
+        ],
+        [
+          46,
+          210
+        ]
+      ],
+      "oracleTouchedTie": 0.0546875,
+      "oracleOrderAgreement": 0.869140625
+    },
+    {
+      "seed": 71,
+      "model": "relative-order-oracle",
+      "condition": "jitter-4",
+      "n": 512,
+      "accuracy": 0.896484375,
+      "logLoss": 0.39742608938285395,
+      "confusion": [
+        [
+          222,
+          34
+        ],
+        [
+          19,
+          237
+        ]
+      ],
+      "oracleTouchedTie": 0.0546875,
+      "oracleOrderAgreement": 0.869140625
+    },
+    {
+      "seed": 71,
+      "model": "lif-context",
+      "condition": "jitter-10",
+      "n": 512,
+      "accuracy": 0.5390625,
+      "logLoss": 1.1744557343504634,
+      "confusion": [
+        [
+          212,
+          44
+        ],
+        [
+          192,
+          64
+        ]
+      ],
+      "oracleTouchedTie": 0.05078125,
+      "oracleOrderAgreement": 0.646484375
+    },
+    {
+      "seed": 71,
+      "model": "lif-reset",
+      "condition": "jitter-10",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599468,
+      "confusion": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0.05078125,
+      "oracleOrderAgreement": 0.646484375
+    },
+    {
+      "seed": 71,
+      "model": "leaky-context",
+      "condition": "jitter-10",
+      "n": 512,
+      "accuracy": 0.671875,
+      "logLoss": 1.4664090102260576,
+      "confusion": [
+        [
+          164,
+          92
+        ],
+        [
+          76,
+          180
+        ]
+      ],
+      "oracleTouchedTie": 0.05078125,
+      "oracleOrderAgreement": 0.646484375
+    },
+    {
+      "seed": 71,
+      "model": "count-only",
+      "condition": "jitter-10",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599468,
+      "confusion": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0.05078125,
+      "oracleOrderAgreement": 0.646484375
+    },
+    {
+      "seed": 71,
+      "model": "absolute-bin",
+      "condition": "jitter-10",
+      "n": 512,
+      "accuracy": 0.625,
+      "logLoss": 0.6431534665179475,
+      "confusion": [
+        [
+          157,
+          99
+        ],
+        [
+          93,
+          163
+        ]
+      ],
+      "oracleTouchedTie": 0.05078125,
+      "oracleOrderAgreement": 0.646484375
+    },
+    {
+      "seed": 71,
+      "model": "relative-order-oracle",
+      "condition": "jitter-10",
+      "n": 512,
+      "accuracy": 0.671875,
+      "logLoss": 1.435839583379342,
+      "confusion": [
+        [
+          164,
+          92
+        ],
+        [
+          76,
+          180
+        ]
+      ],
+      "oracleTouchedTie": 0.05078125,
+      "oracleOrderAgreement": 0.646484375
+    },
+    {
+      "seed": 71,
+      "model": "lif-context",
+      "condition": "order-scramble",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 2.226859626892798,
+      "confusion": [
+        [
+          134,
+          122
+        ],
+        [
+          134,
+          122
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 0.5
+    },
+    {
+      "seed": 71,
+      "model": "lif-reset",
+      "condition": "order-scramble",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599468,
+      "confusion": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 0.5
+    },
+    {
+      "seed": 71,
+      "model": "leaky-context",
+      "condition": "order-scramble",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 2.2447686113869074,
+      "confusion": [
+        [
+          134,
+          122
+        ],
+        [
+          134,
+          122
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 0.5
+    },
+    {
+      "seed": 71,
+      "model": "count-only",
+      "condition": "order-scramble",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599468,
+      "confusion": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 0.5
+    },
+    {
+      "seed": 71,
+      "model": "absolute-bin",
+      "condition": "order-scramble",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6960688311229106,
+      "confusion": [
+        [
+          134,
+          122
+        ],
+        [
+          134,
+          122
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 0.5
+    },
+    {
+      "seed": 71,
+      "model": "relative-order-oracle",
+      "condition": "order-scramble",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 2.3076102609207965,
+      "confusion": [
+        [
+          134,
+          122
+        ],
+        [
+          134,
+          122
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 0.5
+    },
+    {
+      "seed": 97,
+      "model": "lif-context",
+      "condition": "validation",
+      "n": 256,
+      "accuracy": 1,
+      "logLoss": 0.011843695777942942,
+      "confusion": [
+        [
+          128,
+          0
+        ],
+        [
+          0,
+          128
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 97,
+      "model": "lif-reset",
+      "condition": "validation",
+      "n": 256,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599466,
+      "confusion": [
+        [
+          0,
+          128
+        ],
+        [
+          0,
+          128
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 97,
+      "model": "leaky-context",
+      "condition": "validation",
+      "n": 256,
+      "accuracy": 1,
+      "logLoss": 0.01686679055246126,
+      "confusion": [
+        [
+          128,
+          0
+        ],
+        [
+          0,
+          128
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 97,
+      "model": "count-only",
+      "condition": "validation",
+      "n": 256,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599466,
+      "confusion": [
+        [
+          0,
+          128
+        ],
+        [
+          0,
+          128
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 97,
+      "model": "absolute-bin",
+      "condition": "validation",
+      "n": 256,
+      "accuracy": 1,
+      "logLoss": 0.6341972665158419,
+      "confusion": [
+        [
+          128,
+          0
+        ],
+        [
+          0,
+          128
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 97,
+      "model": "relative-order-oracle",
+      "condition": "validation",
+      "n": 256,
+      "accuracy": 1,
+      "logLoss": 0.010050335853501438,
+      "confusion": [
+        [
+          128,
+          0
+        ],
+        [
+          0,
+          128
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 97,
+      "model": "lif-context",
+      "condition": "heldout-clean",
+      "n": 512,
+      "accuracy": 1,
+      "logLoss": 0.011843695777942862,
+      "confusion": [
+        [
+          256,
+          0
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 97,
+      "model": "lif-reset",
+      "condition": "heldout-clean",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599468,
+      "confusion": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 97,
+      "model": "leaky-context",
+      "condition": "heldout-clean",
+      "n": 512,
+      "accuracy": 1,
+      "logLoss": 0.020748929005402667,
+      "confusion": [
+        [
+          256,
+          0
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 97,
+      "model": "count-only",
+      "condition": "heldout-clean",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599468,
+      "confusion": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 97,
+      "model": "absolute-bin",
+      "condition": "heldout-clean",
+      "n": 512,
+      "accuracy": 1,
+      "logLoss": 0.6174169925737867,
+      "confusion": [
+        [
+          256,
+          0
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 97,
+      "model": "relative-order-oracle",
+      "condition": "heldout-clean",
+      "n": 512,
+      "accuracy": 1,
+      "logLoss": 0.010050335853501404,
+      "confusion": [
+        [
+          256,
+          0
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 97,
+      "model": "lif-context",
+      "condition": "phase-shift",
+      "n": 512,
+      "accuracy": 1,
+      "logLoss": 0.011843695777942862,
+      "confusion": [
+        [
+          256,
+          0
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 97,
+      "model": "lif-reset",
+      "condition": "phase-shift",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599468,
+      "confusion": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 97,
+      "model": "leaky-context",
+      "condition": "phase-shift",
+      "n": 512,
+      "accuracy": 1,
+      "logLoss": 0.020748929005402667,
+      "confusion": [
+        [
+          256,
+          0
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 97,
+      "model": "count-only",
+      "condition": "phase-shift",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599468,
+      "confusion": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 97,
+      "model": "absolute-bin",
+      "condition": "phase-shift",
+      "n": 512,
+      "accuracy": 1,
+      "logLoss": 0.6231539021934842,
+      "confusion": [
+        [
+          256,
+          0
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 97,
+      "model": "relative-order-oracle",
+      "condition": "phase-shift",
+      "n": 512,
+      "accuracy": 1,
+      "logLoss": 0.010050335853501404,
+      "confusion": [
+        [
+          256,
+          0
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 1
+    },
+    {
+      "seed": 97,
+      "model": "lif-context",
+      "condition": "jitter-4",
+      "n": 512,
+      "accuracy": 0.8125,
+      "logLoss": 0.4044585994027806,
+      "confusion": [
+        [
+          248,
+          8
+        ],
+        [
+          88,
+          168
+        ]
+      ],
+      "oracleTouchedTie": 0.0390625,
+      "oracleOrderAgreement": 0.904296875
+    },
+    {
+      "seed": 97,
+      "model": "lif-reset",
+      "condition": "jitter-4",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599468,
+      "confusion": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0.0390625,
+      "oracleOrderAgreement": 0.904296875
+    },
+    {
+      "seed": 97,
+      "model": "leaky-context",
+      "condition": "jitter-4",
+      "n": 512,
+      "accuracy": 0.923828125,
+      "logLoss": 0.47852027042435974,
+      "confusion": [
+        [
+          241,
+          15
+        ],
+        [
+          24,
+          232
+        ]
+      ],
+      "oracleTouchedTie": 0.0390625,
+      "oracleOrderAgreement": 0.904296875
+    },
+    {
+      "seed": 97,
+      "model": "count-only",
+      "condition": "jitter-4",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599468,
+      "confusion": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0.0390625,
+      "oracleOrderAgreement": 0.904296875
+    },
+    {
+      "seed": 97,
+      "model": "absolute-bin",
+      "condition": "jitter-4",
+      "n": 512,
+      "accuracy": 0.875,
+      "logLoss": 0.6233887659749066,
+      "confusion": [
+        [
+          223,
+          33
+        ],
+        [
+          31,
+          225
+        ]
+      ],
+      "oracleTouchedTie": 0.0390625,
+      "oracleOrderAgreement": 0.904296875
+    },
+    {
+      "seed": 97,
+      "model": "relative-order-oracle",
+      "condition": "jitter-4",
+      "n": 512,
+      "accuracy": 0.923828125,
+      "logLoss": 0.2970042666113785,
+      "confusion": [
+        [
+          231,
+          25
+        ],
+        [
+          14,
+          242
+        ]
+      ],
+      "oracleTouchedTie": 0.0390625,
+      "oracleOrderAgreement": 0.904296875
+    },
+    {
+      "seed": 97,
+      "model": "lif-context",
+      "condition": "jitter-10",
+      "n": 512,
+      "accuracy": 0.53125,
+      "logLoss": 1.197751610555786,
+      "confusion": [
+        [
+          211,
+          45
+        ],
+        [
+          195,
+          61
+        ]
+      ],
+      "oracleTouchedTie": 0.05078125,
+      "oracleOrderAgreement": 0.634765625
+    },
+    {
+      "seed": 97,
+      "model": "lif-reset",
+      "condition": "jitter-10",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599468,
+      "confusion": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0.05078125,
+      "oracleOrderAgreement": 0.634765625
+    },
+    {
+      "seed": 97,
+      "model": "leaky-context",
+      "condition": "jitter-10",
+      "n": 512,
+      "accuracy": 0.66015625,
+      "logLoss": 1.6575769720936921,
+      "confusion": [
+        [
+          178,
+          78
+        ],
+        [
+          96,
+          160
+        ]
+      ],
+      "oracleTouchedTie": 0.05078125,
+      "oracleOrderAgreement": 0.634765625
+    },
+    {
+      "seed": 97,
+      "model": "count-only",
+      "condition": "jitter-10",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599468,
+      "confusion": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0.05078125,
+      "oracleOrderAgreement": 0.634765625
+    },
+    {
+      "seed": 97,
+      "model": "absolute-bin",
+      "condition": "jitter-10",
+      "n": 512,
+      "accuracy": 0.6328125,
+      "logLoss": 0.6337566327297881,
+      "confusion": [
+        [
+          155,
+          101
+        ],
+        [
+          87,
+          169
+        ]
+      ],
+      "oracleTouchedTie": 0.05078125,
+      "oracleOrderAgreement": 0.634765625
+    },
+    {
+      "seed": 97,
+      "model": "relative-order-oracle",
+      "condition": "jitter-10",
+      "n": 512,
+      "accuracy": 0.66015625,
+      "logLoss": 1.4896886441231065,
+      "confusion": [
+        [
+          165,
+          91
+        ],
+        [
+          83,
+          173
+        ]
+      ],
+      "oracleTouchedTie": 0.05078125,
+      "oracleOrderAgreement": 0.634765625
+    },
+    {
+      "seed": 97,
+      "model": "lif-context",
+      "condition": "order-scramble",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 2.226859626892798,
+      "confusion": [
+        [
+          136,
+          120
+        ],
+        [
+          136,
+          120
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 0.5
+    },
+    {
+      "seed": 97,
+      "model": "lif-reset",
+      "condition": "order-scramble",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599468,
+      "confusion": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 0.5
+    },
+    {
+      "seed": 97,
+      "model": "leaky-context",
+      "condition": "order-scramble",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 2.26568857251708,
+      "confusion": [
+        [
+          136,
+          120
+        ],
+        [
+          136,
+          120
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 0.5
+    },
+    {
+      "seed": 97,
+      "model": "count-only",
+      "condition": "order-scramble",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.6931471805599468,
+      "confusion": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 0.5
+    },
+    {
+      "seed": 97,
+      "model": "absolute-bin",
+      "condition": "order-scramble",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 0.697113325836163,
+      "confusion": [
+        [
+          136,
+          120
+        ],
+        [
+          136,
+          120
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 0.5
+    },
+    {
+      "seed": 97,
+      "model": "relative-order-oracle",
+      "condition": "order-scramble",
+      "n": 512,
+      "accuracy": 0.5,
+      "logLoss": 2.3076102609207965,
+      "confusion": [
+        [
+          136,
+          120
+        ],
+        [
+          136,
+          120
+        ]
+      ],
+      "oracleTouchedTie": 0,
+      "oracleOrderAgreement": 0.5
+    }
+  ],
+  "summary": [
+    {
+      "model": "lif-context",
+      "condition": "validation",
+      "seeds": 5,
+      "meanAccuracy": 1,
+      "accuracySampleSd": 0,
+      "meanLogLoss": 0.011843695777942942,
+      "meanOracleTouchedTie": 0,
+      "meanOracleOrderAgreement": 1
+    },
+    {
+      "model": "lif-reset",
+      "condition": "validation",
+      "seeds": 5,
+      "meanAccuracy": 0.5,
+      "accuracySampleSd": 0,
+      "meanLogLoss": 0.6931471805599466,
+      "meanOracleTouchedTie": 0,
+      "meanOracleOrderAgreement": 1
+    },
+    {
+      "model": "leaky-context",
+      "condition": "validation",
+      "seeds": 5,
+      "meanAccuracy": 1,
+      "accuracySampleSd": 0,
+      "meanLogLoss": 0.01980143015582107,
+      "meanOracleTouchedTie": 0,
+      "meanOracleOrderAgreement": 1
+    },
+    {
+      "model": "count-only",
+      "condition": "validation",
+      "seeds": 5,
+      "meanAccuracy": 0.5,
+      "accuracySampleSd": 0,
+      "meanLogLoss": 0.6931471805599466,
+      "meanOracleTouchedTie": 0,
+      "meanOracleOrderAgreement": 1
+    },
+    {
+      "model": "absolute-bin",
+      "condition": "validation",
+      "seeds": 5,
+      "meanAccuracy": 1,
+      "accuracySampleSd": 0,
+      "meanLogLoss": 0.6307849668667045,
+      "meanOracleTouchedTie": 0,
+      "meanOracleOrderAgreement": 1
+    },
+    {
+      "model": "relative-order-oracle",
+      "condition": "validation",
+      "seeds": 5,
+      "meanAccuracy": 1,
+      "accuracySampleSd": 0,
+      "meanLogLoss": 0.010050335853501438,
+      "meanOracleTouchedTie": 0,
+      "meanOracleOrderAgreement": 1
+    },
+    {
+      "model": "lif-context",
+      "condition": "heldout-clean",
+      "seeds": 5,
+      "meanAccuracy": 1,
+      "accuracySampleSd": 0,
+      "meanLogLoss": 0.011843695777942862,
+      "meanOracleTouchedTie": 0,
+      "meanOracleOrderAgreement": 1
+    },
+    {
+      "model": "lif-reset",
+      "condition": "heldout-clean",
+      "seeds": 5,
+      "meanAccuracy": 0.5,
+      "accuracySampleSd": 0,
+      "meanLogLoss": 0.6931471805599468,
+      "meanOracleTouchedTie": 0,
+      "meanOracleOrderAgreement": 1
+    },
+    {
+      "model": "leaky-context",
+      "condition": "heldout-clean",
+      "seeds": 5,
+      "meanAccuracy": 1,
+      "accuracySampleSd": 0,
+      "meanLogLoss": 0.020615493519446772,
+      "meanOracleTouchedTie": 0,
+      "meanOracleOrderAgreement": 1
+    },
+    {
+      "model": "count-only",
+      "condition": "heldout-clean",
+      "seeds": 5,
+      "meanAccuracy": 0.5,
+      "accuracySampleSd": 0,
+      "meanLogLoss": 0.6931471805599468,
+      "meanOracleTouchedTie": 0,
+      "meanOracleOrderAgreement": 1
+    },
+    {
+      "model": "absolute-bin",
+      "condition": "heldout-clean",
+      "seeds": 5,
+      "meanAccuracy": 1,
+      "accuracySampleSd": 0,
+      "meanLogLoss": 0.6241681214708634,
+      "meanOracleTouchedTie": 0,
+      "meanOracleOrderAgreement": 1
+    },
+    {
+      "model": "relative-order-oracle",
+      "condition": "heldout-clean",
+      "seeds": 5,
+      "meanAccuracy": 1,
+      "accuracySampleSd": 0,
+      "meanLogLoss": 0.010050335853501404,
+      "meanOracleTouchedTie": 0,
+      "meanOracleOrderAgreement": 1
+    },
+    {
+      "model": "lif-context",
+      "condition": "phase-shift",
+      "seeds": 5,
+      "meanAccuracy": 1,
+      "accuracySampleSd": 0,
+      "meanLogLoss": 0.011843695777942862,
+      "meanOracleTouchedTie": 0,
+      "meanOracleOrderAgreement": 1
+    },
+    {
+      "model": "lif-reset",
+      "condition": "phase-shift",
+      "seeds": 5,
+      "meanAccuracy": 0.5,
+      "accuracySampleSd": 0,
+      "meanLogLoss": 0.6931471805599468,
+      "meanOracleTouchedTie": 0,
+      "meanOracleOrderAgreement": 1
+    },
+    {
+      "model": "leaky-context",
+      "condition": "phase-shift",
+      "seeds": 5,
+      "meanAccuracy": 1,
+      "accuracySampleSd": 0,
+      "meanLogLoss": 0.020615493519446772,
+      "meanOracleTouchedTie": 0,
+      "meanOracleOrderAgreement": 1
+    },
+    {
+      "model": "count-only",
+      "condition": "phase-shift",
+      "seeds": 5,
+      "meanAccuracy": 0.5,
+      "accuracySampleSd": 0,
+      "meanLogLoss": 0.6931471805599468,
+      "meanOracleTouchedTie": 0,
+      "meanOracleOrderAgreement": 1
+    },
+    {
+      "model": "absolute-bin",
+      "condition": "phase-shift",
+      "seeds": 5,
+      "meanAccuracy": 1,
+      "accuracySampleSd": 0,
+      "meanLogLoss": 0.626966180417172,
+      "meanOracleTouchedTie": 0,
+      "meanOracleOrderAgreement": 1
+    },
+    {
+      "model": "relative-order-oracle",
+      "condition": "phase-shift",
+      "seeds": 5,
+      "meanAccuracy": 1,
+      "accuracySampleSd": 0,
+      "meanLogLoss": 0.010050335853501404,
+      "meanOracleTouchedTie": 0,
+      "meanOracleOrderAgreement": 1
+    },
+    {
+      "model": "lif-context",
+      "condition": "jitter-4",
+      "seeds": 5,
+      "meanAccuracy": 0.790625,
+      "accuracySampleSd": 0.02300214143818326,
+      "meanLogLoss": 0.47220984582655384,
+      "meanOracleTouchedTie": 0.046484375,
+      "meanOracleOrderAgreement": 0.8828125
+    },
+    {
+      "model": "lif-reset",
+      "condition": "jitter-4",
+      "seeds": 5,
+      "meanAccuracy": 0.5,
+      "accuracySampleSd": 0,
+      "meanLogLoss": 0.6931471805599468,
+      "meanOracleTouchedTie": 0.046484375,
+      "meanOracleOrderAgreement": 0.8828125
+    },
+    {
+      "model": "leaky-context",
+      "condition": "jitter-4",
+      "seeds": 5,
+      "meanAccuracy": 0.905078125,
+      "accuracySampleSd": 0.016434128099970805,
+      "meanLogLoss": 0.5754960100032217,
+      "meanOracleTouchedTie": 0.046484375,
+      "meanOracleOrderAgreement": 0.8828125
+    },
+    {
+      "model": "count-only",
+      "condition": "jitter-4",
+      "seeds": 5,
+      "meanAccuracy": 0.5,
+      "accuracySampleSd": 0,
+      "meanLogLoss": 0.6931471805599468,
+      "meanOracleTouchedTie": 0.046484375,
+      "meanOracleOrderAgreement": 0.8828125
+    },
+    {
+      "model": "absolute-bin",
+      "condition": "jitter-4",
+      "seeds": 5,
+      "meanAccuracy": 0.8609375,
+      "accuracySampleSd": 0.021546430266440018,
+      "meanLogLoss": 0.62780419094231,
+      "meanOracleTouchedTie": 0.046484375,
+      "meanOracleOrderAgreement": 0.8828125
+    },
+    {
+      "model": "relative-order-oracle",
+      "condition": "jitter-4",
+      "seeds": 5,
+      "meanAccuracy": 0.90625,
+      "accuracySampleSd": 0.016223874732261865,
+      "meanLogLoss": 0.36669299889819873,
+      "meanOracleTouchedTie": 0.046484375,
+      "meanOracleOrderAgreement": 0.8828125
+    },
+    {
+      "model": "lif-context",
+      "condition": "jitter-10",
+      "seeds": 5,
+      "meanAccuracy": 0.540625,
+      "accuracySampleSd": 0.039121049870482136,
+      "meanLogLoss": 1.1684658882406838,
+      "meanOracleTouchedTie": 0.062109375,
+      "meanOracleOrderAgreement": 0.636328125
+    },
+    {
+      "model": "lif-reset",
+      "condition": "jitter-10",
+      "seeds": 5,
+      "meanAccuracy": 0.5,
+      "accuracySampleSd": 0,
+      "meanLogLoss": 0.6931471805599468,
+      "meanOracleTouchedTie": 0.062109375,
+      "meanOracleOrderAgreement": 0.636328125
+    },
+    {
+      "model": "leaky-context",
+      "condition": "jitter-10",
+      "seeds": 5,
+      "meanAccuracy": 0.66953125,
+      "accuracySampleSd": 0.04017934647069935,
+      "meanLogLoss": 1.5335980350631093,
+      "meanOracleTouchedTie": 0.062109375,
+      "meanOracleOrderAgreement": 0.636328125
+    },
+    {
+      "model": "count-only",
+      "condition": "jitter-10",
+      "seeds": 5,
+      "meanAccuracy": 0.5,
+      "accuracySampleSd": 0,
+      "meanLogLoss": 0.6931471805599468,
+      "meanOracleTouchedTie": 0.062109375,
+      "meanOracleOrderAgreement": 0.636328125
+    },
+    {
+      "model": "absolute-bin",
+      "condition": "jitter-10",
+      "seeds": 5,
+      "meanAccuracy": 0.64609375,
+      "accuracySampleSd": 0.02647186974309356,
+      "meanLogLoss": 0.6383633335153772,
+      "meanOracleTouchedTie": 0.062109375,
+      "meanOracleOrderAgreement": 0.636328125
+    },
+    {
+      "model": "relative-order-oracle",
+      "condition": "jitter-10",
+      "seeds": 5,
+      "meanAccuracy": 0.667578125,
+      "accuracySampleSd": 0.037629983058725926,
+      "meanLogLoss": 1.4381928837489055,
+      "meanOracleTouchedTie": 0.062109375,
+      "meanOracleOrderAgreement": 0.636328125
+    },
+    {
+      "model": "lif-context",
+      "condition": "order-scramble",
+      "seeds": 5,
+      "meanAccuracy": 0.5,
+      "accuracySampleSd": 0,
+      "meanLogLoss": 2.226859626892798,
+      "meanOracleTouchedTie": 0,
+      "meanOracleOrderAgreement": 0.5
+    },
+    {
+      "model": "lif-reset",
+      "condition": "order-scramble",
+      "seeds": 5,
+      "meanAccuracy": 0.5,
+      "accuracySampleSd": 0,
+      "meanLogLoss": 0.6931471805599468,
+      "meanOracleTouchedTie": 0,
+      "meanOracleOrderAgreement": 0.5
+    },
+    {
+      "model": "leaky-context",
+      "condition": "order-scramble",
+      "seeds": 5,
+      "meanAccuracy": 0.5,
+      "accuracySampleSd": 0,
+      "meanLogLoss": 2.2511479635004217,
+      "meanOracleTouchedTie": 0,
+      "meanOracleOrderAgreement": 0.5
+    },
+    {
+      "model": "count-only",
+      "condition": "order-scramble",
+      "seeds": 5,
+      "meanAccuracy": 0.5,
+      "accuracySampleSd": 0,
+      "meanLogLoss": 0.6931471805599468,
+      "meanOracleTouchedTie": 0,
+      "meanOracleOrderAgreement": 0.5
+    },
+    {
+      "model": "absolute-bin",
+      "condition": "order-scramble",
+      "seeds": 5,
+      "meanAccuracy": 0.5,
+      "accuracySampleSd": 0,
+      "meanLogLoss": 0.6965027512432064,
+      "meanOracleTouchedTie": 0,
+      "meanOracleOrderAgreement": 0.5
+    },
+    {
+      "model": "relative-order-oracle",
+      "condition": "order-scramble",
+      "seeds": 5,
+      "meanAccuracy": 0.5,
+      "accuracySampleSd": 0,
+      "meanLogLoss": 2.3076102609207965,
+      "meanOracleTouchedTie": 0,
+      "meanOracleOrderAgreement": 0.5
+    }
+  ],
+  "readoutParameters": [
+    {
+      "seed": 11,
+      "model": "lif-context",
+      "mu": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.4330127018922193,
+        0.4330127018922193,
+        0.4330127018922193,
+        0.4330127018922193
+      ],
+      "w": [
+        1.1709383462843448e-16,
+        -9.427616812247419e-17,
+        9.427616812247419e-17,
+        3.376413158788337e-17,
+        -3.376413158788337e-17,
+        1.9182600661326927,
+        -1.918260066132692,
+        -1.9182600661326923,
+        1.9182600661326927
+      ]
+    },
+    {
+      "seed": 11,
+      "model": "lif-reset",
+      "mu": [
+        0,
+        0,
+        0.5,
+        0.5,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        0.5,
+        0.5,
+        1,
+        1,
+        1,
+        1
+      ],
+      "w": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": 11,
+      "model": "leaky-context",
+      "mu": [
+        0.2526899101867313,
+        0.2526899101867313,
+        0.24944902579648862,
+        0.24944902579648862,
+        0.06285266686500643,
+        0.06285266686500643,
+        0.06285266686500643,
+        0.06285266686500643
+      ],
+      "scale": [
+        0.2627010082595415,
+        0.2627010082595415,
+        0.2595466473518471,
+        0.2595466473518471,
+        0.11421957083960099,
+        0.11421957083960098,
+        0.11421957083960098,
+        0.11421957083960098
+      ],
+      "w": [
+        -1.3206567136674627e-16,
+        7.875656106593414e-17,
+        -1.1782949285028298e-17,
+        6.151293424187239e-17,
+        1.6838881430560586e-19,
+        2.0459751105592847,
+        -2.045975110559285,
+        -2.045975110559285,
+        2.0459751105592847
+      ]
+    },
+    {
+      "seed": 11,
+      "model": "count-only",
+      "mu": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "w": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": 11,
+      "model": "absolute-bin",
+      "mu": [
+        0.14996337890625,
+        0.14996337890625,
+        0.5904541015625,
+        0.5904541015625,
+        0.08850383758544922,
+        0.08850383758544922,
+        0.08850383758544922,
+        0.08850383758544922
+      ],
+      "scale": [
+        0.03823037757133789,
+        0.03823037757133789,
+        0.03798074132626705,
+        0.03798074132626705,
+        0.02315134441538052,
+        0.02315134441538052,
+        0.02315134441538052,
+        0.02315134441538052
+      ],
+      "w": [
+        6.044427111606687e-18,
+        -1.7326830560445174e-16,
+        1.70998610893288e-17,
+        -4.5403187190408026e-17,
+        5.739001064092096e-18,
+        1.0804429659529056,
+        -1.0804429659529053,
+        -1.0804429659529053,
+        1.0804429659529053
+      ]
+    },
+    {
+      "seed": 23,
+      "model": "lif-context",
+      "mu": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.4330127018922193,
+        0.4330127018922193,
+        0.4330127018922193,
+        0.4330127018922193
+      ],
+      "w": [
+        1.1709383462843448e-16,
+        -9.427616812247419e-17,
+        9.427616812247419e-17,
+        3.376413158788337e-17,
+        -3.376413158788337e-17,
+        1.9182600661326927,
+        -1.918260066132692,
+        -1.9182600661326923,
+        1.9182600661326927
+      ]
+    },
+    {
+      "seed": 23,
+      "model": "lif-reset",
+      "mu": [
+        0,
+        0,
+        0.5,
+        0.5,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        0.5,
+        0.5,
+        1,
+        1,
+        1,
+        1
+      ],
+      "w": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": 23,
+      "model": "leaky-context",
+      "mu": [
+        0.2605663195980686,
+        0.2605663195980686,
+        0.2568519408057715,
+        0.2568519408057715,
+        0.06691773917392806,
+        0.06691773917392806,
+        0.06691773917392806,
+        0.06691773917392806
+      ],
+      "scale": [
+        0.269520143807684,
+        0.269520143807684,
+        0.2662803505812589,
+        0.2662803505812589,
+        0.12137939476402733,
+        0.12137939476402733,
+        0.12137939476402733,
+        0.12137939476402733
+      ],
+      "w": [
+        -8.753979630754787e-17,
+        5.813783259263707e-17,
+        -3.6122139769874124e-17,
+        4.5838015782245237e-17,
+        -2.1677857545186836e-17,
+        2.041444482712094,
+        -2.0414444827120946,
+        -2.0414444827120946,
+        2.0414444827120946
+      ]
+    },
+    {
+      "seed": 23,
+      "model": "count-only",
+      "mu": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "w": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": 23,
+      "model": "absolute-bin",
+      "mu": [
+        0.1463623046875,
+        0.1463623046875,
+        0.586669921875,
+        0.586669921875,
+        0.08587169647216797,
+        0.08587169647216797,
+        0.08587169647216797,
+        0.08587169647216797
+      ],
+      "scale": [
+        0.03712844358714812,
+        0.03712844358714812,
+        0.038266268542895866,
+        0.038266268542895866,
+        0.02257468303316548,
+        0.02257468303316548,
+        0.02257468303316548,
+        0.02257468303316548
+      ],
+      "w": [
+        -3.1712913545201005e-18,
+        3.978380897181942e-17,
+        5.440608008899741e-19,
+        1.6058293212957595e-17,
+        -1.2326672622957256e-17,
+        1.0489800491392454,
+        -1.0489800491392454,
+        -1.0489800491392454,
+        1.0489800491392454
+      ]
+    },
+    {
+      "seed": 47,
+      "model": "lif-context",
+      "mu": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.4330127018922193,
+        0.4330127018922193,
+        0.4330127018922193,
+        0.4330127018922193
+      ],
+      "w": [
+        1.1709383462843448e-16,
+        -9.427616812247419e-17,
+        9.427616812247419e-17,
+        3.376413158788337e-17,
+        -3.376413158788337e-17,
+        1.9182600661326927,
+        -1.918260066132692,
+        -1.9182600661326923,
+        1.9182600661326927
+      ]
+    },
+    {
+      "seed": 47,
+      "model": "lif-reset",
+      "mu": [
+        0,
+        0,
+        0.5,
+        0.5,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        0.5,
+        0.5,
+        1,
+        1,
+        1,
+        1
+      ],
+      "w": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": 47,
+      "model": "leaky-context",
+      "mu": [
+        0.2524695165469814,
+        0.2524695165469814,
+        0.25264057466395734,
+        0.25264057466395734,
+        0.06386228392799155,
+        0.06386228392799155,
+        0.06386228392799155,
+        0.06386228392799155
+      ],
+      "scale": [
+        0.2619069352513682,
+        0.2619069352513682,
+        0.26300364202729926,
+        0.26300364202729926,
+        0.11671850712964187,
+        0.11671850712964187,
+        0.11671850712964185,
+        0.11671850712964185
+      ],
+      "w": [
+        8.944667923005412e-19,
+        3.580016542676424e-18,
+        1.2872174839926222e-17,
+        5.697635667432754e-17,
+        -3.655548624299849e-17,
+        2.0594511882277504,
+        -2.0594511882277504,
+        -2.0594511882277504,
+        2.0594511882277504
+      ]
+    },
+    {
+      "seed": 47,
+      "model": "count-only",
+      "mu": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "w": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": 47,
+      "model": "absolute-bin",
+      "mu": [
+        0.14739990234375,
+        0.14739990234375,
+        0.58740234375,
+        0.58740234375,
+        0.08654594421386719,
+        0.08654594421386719,
+        0.08654594421386719,
+        0.08654594421386719
+      ],
+      "scale": [
+        0.03812186673843866,
+        0.03812186673843866,
+        0.03883908276434429,
+        0.03883908276434429,
+        0.02296817272974389,
+        0.02296817272974389,
+        0.02296817272974389,
+        0.02296817272974389
+      ],
+      "w": [
+        -2.8731357570865868e-18,
+        4.727829904335309e-19,
+        1.2014044386354236e-16,
+        3.479323100603419e-17,
+        -7.257747214373231e-18,
+        1.1089417504992927,
+        -1.1089417504992927,
+        -1.1089417504992929,
+        1.1089417504992927
+      ]
+    },
+    {
+      "seed": 71,
+      "model": "lif-context",
+      "mu": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.4330127018922193,
+        0.4330127018922193,
+        0.4330127018922193,
+        0.4330127018922193
+      ],
+      "w": [
+        1.1709383462843448e-16,
+        -9.427616812247419e-17,
+        9.427616812247419e-17,
+        3.376413158788337e-17,
+        -3.376413158788337e-17,
+        1.9182600661326927,
+        -1.918260066132692,
+        -1.9182600661326923,
+        1.9182600661326927
+      ]
+    },
+    {
+      "seed": 71,
+      "model": "lif-reset",
+      "mu": [
+        0,
+        0,
+        0.5,
+        0.5,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        0.5,
+        0.5,
+        1,
+        1,
+        1,
+        1
+      ],
+      "w": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": 71,
+      "model": "leaky-context",
+      "mu": [
+        0.2604073420399826,
+        0.2604073420399826,
+        0.2567404732294926,
+        0.2567404732294926,
+        0.06719322391555986,
+        0.06719322391555986,
+        0.06719322391555986,
+        0.06719322391555986
+      ],
+      "scale": [
+        0.26936103495110547,
+        0.26936103495110547,
+        0.26626611064778083,
+        0.26626611064778083,
+        0.12269708566609354,
+        0.12269708566609354,
+        0.12269708566609354,
+        0.12269708566609355
+      ],
+      "w": [
+        -2.174039231652618e-16,
+        8.917534441648983e-18,
+        4.179454656940127e-17,
+        -7.404145818569578e-17,
+        1.3177607558487593e-16,
+        2.0582634600553638,
+        -2.058263460055364,
+        -2.058263460055364,
+        2.0582634600553638
+      ]
+    },
+    {
+      "seed": 71,
+      "model": "count-only",
+      "mu": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "w": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": 71,
+      "model": "absolute-bin",
+      "mu": [
+        0.14788818359375,
+        0.14788818359375,
+        0.58734130859375,
+        0.58734130859375,
+        0.0868692398071289,
+        0.0868692398071289,
+        0.0868692398071289,
+        0.0868692398071289
+      ],
+      "scale": [
+        0.03737420400518225,
+        0.03737420400518225,
+        0.03816015397266198,
+        0.03816015397266198,
+        0.022786534593002544,
+        0.022786534593002544,
+        0.022786534593002544,
+        0.022786534593002544
+      ],
+      "w": [
+        -1.145188544687814e-17,
+        -1.0594992870258038e-16,
+        -7.359097939054803e-18,
+        4.021251885058807e-17,
+        -7.284800419273737e-17,
+        1.022963121210461,
+        -1.022963121210461,
+        -1.0229631212104613,
+        1.0229631212104613
+      ]
+    },
+    {
+      "seed": 97,
+      "model": "lif-context",
+      "mu": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.4330127018922193,
+        0.4330127018922193,
+        0.4330127018922193,
+        0.4330127018922193
+      ],
+      "w": [
+        1.1709383462843448e-16,
+        -9.427616812247419e-17,
+        9.427616812247419e-17,
+        3.376413158788337e-17,
+        -3.376413158788337e-17,
+        1.9182600661326927,
+        -1.918260066132692,
+        -1.9182600661326923,
+        1.9182600661326927
+      ]
+    },
+    {
+      "seed": 97,
+      "model": "lif-reset",
+      "mu": [
+        0,
+        0,
+        0.5,
+        0.5,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        0.5,
+        0.5,
+        1,
+        1,
+        1,
+        1
+      ],
+      "w": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": 97,
+      "model": "leaky-context",
+      "mu": [
+        0.24750503382699418,
+        0.24750503382699418,
+        0.2499955490620241,
+        0.2499955490620241,
+        0.06171827658565648,
+        0.06171827658565648,
+        0.06171827658565648,
+        0.06171827658565648
+      ],
+      "scale": [
+        0.2564805702509691,
+        0.2564805702509691,
+        0.25968820150157895,
+        0.259688201501579,
+        0.11192175848613413,
+        0.11192175848613413,
+        0.11192175848613413,
+        0.11192175848613413
+      ],
+      "w": [
+        2.458174316226705e-17,
+        -1.0852395285664894e-16,
+        1.0304533627038957e-16,
+        -4.8181189715914315e-18,
+        -1.3705159086378143e-18,
+        2.0400700650045995,
+        -2.040070065004598,
+        -2.0400700650045986,
+        2.040070065004599
+      ]
+    },
+    {
+      "seed": 97,
+      "model": "count-only",
+      "mu": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "w": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": 97,
+      "model": "absolute-bin",
+      "mu": [
+        0.14727783203125,
+        0.14727783203125,
+        0.58428955078125,
+        0.58428955078125,
+        0.08604240417480469,
+        0.08604240417480469,
+        0.08604240417480469,
+        0.08604240417480469
+      ],
+      "scale": [
+        0.038442216831867916,
+        0.038442216831867916,
+        0.037723034957433704,
+        0.037723034957433704,
+        0.023160251951996075,
+        0.023160251951996075,
+        0.023160251951996075,
+        0.023160251951996075
+      ],
+      "w": [
+        -6.1257422745431e-18,
+        1.783049096677337e-16,
+        7.838030247751869e-18,
+        5.085654454794823e-17,
+        -1.2937619445683556e-19,
+        1.0873304016821919,
+        -1.087330401682192,
+        -1.087330401682192,
+        1.087330401682192
+      ]
+    }
+  ]
+}

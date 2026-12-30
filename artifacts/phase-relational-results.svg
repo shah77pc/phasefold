@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc"><title id="title">Phase-relational spike coding: measured synthetic results</title><desc id="desc">Five seeded runs. Accuracy and log loss for LIF, context reset, leaky analog, count, absolute-bin and oracle baselines.</desc><rect width="100%" height="100%" fill="#101a29"/>
+<text x="54" y="56" fill="#edf2f7" font-family="system-ui,Arial" font-size="30" font-weight="700">Phase-relational spike coding</text>
+<text x="54" y="87" fill="#edf2f7" font-family="system-ui,Arial" font-size="15" opacity=".76">Measured across 5 seeds · synthetic neuron timing only · no market data</text>
+<text x="45" y="131" fill="#edf2f7" font-family="system-ui,Arial" font-size="21" font-weight="650">Balanced accuracy</text>
+<line x1="97" x2="575" y1="460" y2="460" stroke="#34465b" stroke-width="1"/>
+<text x="89" y="464" fill="#edf2f7" font-family="system-ui,Arial" font-size="12" text-anchor="end" opacity=".75">0%</text>
+<line x1="97" x2="575" y1="382.5" y2="382.5" stroke="#34465b" stroke-width="1"/>
+<text x="89" y="386.5" fill="#edf2f7" font-family="system-ui,Arial" font-size="12" text-anchor="end" opacity=".75">25%</text>
+<line x1="97" x2="575" y1="305" y2="305" stroke="#34465b" stroke-width="1"/>
+<text x="89" y="309" fill="#edf2f7" font-family="system-ui,Arial" font-size="12" text-anchor="end" opacity=".75">50%</text>
+<line x1="97" x2="575" y1="227.5" y2="227.5" stroke="#34465b" stroke-width="1"/>
+<text x="89" y="231.5" fill="#edf2f7" font-family="system-ui,Arial" font-size="12" text-anchor="end" opacity=".75">75%</text>
+<line x1="97" x2="575" y1="150" y2="150" stroke="#34465b" stroke-width="1"/>
+<text x="89" y="154" fill="#edf2f7" font-family="system-ui,Arial" font-size="12" text-anchor="end" opacity=".75">100%</text>
+<text x="97" y="482" fill="#edf2f7" font-family="system-ui,Arial" font-size="12" text-anchor="middle" opacity=".85">Held-out onset</text>
+<text x="216.5" y="482" fill="#edf2f7" font-family="system-ui,Arial" font-size="12" text-anchor="middle" opacity=".85">Phase shift</text>
+<text x="336" y="482" fill="#edf2f7" font-family="system-ui,Arial" font-size="12" text-anchor="middle" opacity=".85">Jitter ±4 ms</text>
+<text x="455.5" y="482" fill="#edf2f7" font-family="system-ui,Arial" font-size="12" text-anchor="middle" opacity=".85">Jitter ±10 ms</text>
+<text x="575" y="482" fill="#edf2f7" font-family="system-ui,Arial" font-size="12" text-anchor="middle" opacity=".85">Order scramble</text>
+<polyline fill="none" stroke="#e8a132" stroke-width="2.7"  points="97,150 216.5,150 336,214.90625 455.5,292.40625 575,305"/>
+<circle cx="97" cy="150" r="4" fill="#e8a132"/>
+<circle cx="216.5" cy="150" r="4" fill="#e8a132"/>
+<circle cx="336" cy="214.90625" r="4" fill="#e8a132"/>
+<circle cx="455.5" cy="292.40625" r="4" fill="#e8a132"/>
+<circle cx="575" cy="305" r="4" fill="#e8a132"/>
+<polyline fill="none" stroke="#969ca5" stroke-width="1.8" stroke-dasharray="8 5" points="97,305 216.5,305 336,305 455.5,305 575,305"/>
+<circle cx="97" cy="305" r="3" fill="#969ca5"/>
+<circle cx="216.5" cy="305" r="3" fill="#969ca5"/>
+<circle cx="336" cy="305" r="3" fill="#969ca5"/>
+<circle cx="455.5" cy="305" r="3" fill="#969ca5"/>
+<circle cx="575" cy="305" r="3" fill="#969ca5"/>
+<polyline fill="none" stroke="#4bd9c9" stroke-width="2.7"  points="97,150 216.5,150 336,179.42578125 455.5,252.4453125 575,305"/>
+<circle cx="97" cy="150" r="4" fill="#4bd9c9"/>
+<circle cx="216.5" cy="150" r="4" fill="#4bd9c9"/>
+<circle cx="336" cy="179.42578125" r="4" fill="#4bd9c9"/>
+<circle cx="455.5" cy="252.4453125" r="4" fill="#4bd9c9"/>
+<circle cx="575" cy="305" r="4" fill="#4bd9c9"/>
+<polyline fill="none" stroke="#d0d4da" stroke-width="1.8" stroke-dasharray="2 4" points="97,305 216.5,305 336,305 455.5,305 575,305"/>
+<circle cx="97" cy="305" r="3" fill="#d0d4da"/>
+<circle cx="216.5" cy="305" r="3" fill="#d0d4da"/>
+<circle cx="336" cy="305" r="3" fill="#d0d4da"/>
+<circle cx="455.5" cy="305" r="3" fill="#d0d4da"/>
+<circle cx="575" cy="305" r="3" fill="#d0d4da"/>
+<polyline fill="none" stroke="#7f9df5" stroke-width="2.7"  points="97,150 216.5,150 336,193.109375 455.5,259.7109375 575,305"/>
+<circle cx="97" cy="150" r="4" fill="#7f9df5"/>
+<circle cx="216.5" cy="150" r="4" fill="#7f9df5"/>
+<circle cx="336" cy="193.109375" r="4" fill="#7f9df5"/>
+<circle cx="455.5" cy="259.7109375" r="4" fill="#7f9df5"/>
+<circle cx="575" cy="305" r="4" fill="#7f9df5"/>
+<polyline fill="none" stroke="#da9ebc" stroke-width="2.7" stroke-dasharray="5 5" points="97,150 216.5,150 336,179.0625 455.5,253.05078125 575,305"/>
+<circle cx="97" cy="150" r="4" fill="#da9ebc"/>
+<circle cx="216.5" cy="150" r="4" fill="#da9ebc"/>
+<circle cx="336" cy="179.0625" r="4" fill="#da9ebc"/>
+<circle cx="455.5" cy="253.05078125" r="4" fill="#da9ebc"/>
+<circle cx="575" cy="305" r="4" fill="#da9ebc"/>
+<text x="635" y="131" fill="#edf2f7" font-family="system-ui,Arial" font-size="21" font-weight="650">Binary log loss (lower is better)</text>
+<line x1="687" x2="1145" y1="460" y2="460" stroke="#34465b" stroke-width="1"/>
+<text x="679" y="464" fill="#edf2f7" font-family="system-ui,Arial" font-size="12" text-anchor="end" opacity=".75">0.0</text>
+<line x1="687" x2="1145" y1="398" y2="398" stroke="#34465b" stroke-width="1"/>
+<text x="679" y="402" fill="#edf2f7" font-family="system-ui,Arial" font-size="12" text-anchor="end" opacity=".75">0.5</text>
+<line x1="687" x2="1145" y1="336" y2="336" stroke="#34465b" stroke-width="1"/>
+<text x="679" y="340" fill="#edf2f7" font-family="system-ui,Arial" font-size="12" text-anchor="end" opacity=".75">1.0</text>
+<line x1="687" x2="1145" y1="274" y2="274" stroke="#34465b" stroke-width="1"/>
+<text x="679" y="278" fill="#edf2f7" font-family="system-ui,Arial" font-size="12" text-anchor="end" opacity=".75">1.5</text>
+<line x1="687" x2="1145" y1="212" y2="212" stroke="#34465b" stroke-width="1"/>
+<text x="679" y="216" fill="#edf2f7" font-family="system-ui,Arial" font-size="12" text-anchor="end" opacity=".75">2.0</text>
+<line x1="687" x2="1145" y1="150" y2="150" stroke="#34465b" stroke-width="1"/>
+<text x="679" y="154" fill="#edf2f7" font-family="system-ui,Arial" font-size="12" text-anchor="end" opacity=".75">2.5</text>
+<text x="687" y="482" fill="#edf2f7" font-family="system-ui,Arial" font-size="12" text-anchor="middle" opacity=".85">Held-out onset</text>
+<text x="801.5" y="482" fill="#edf2f7" font-family="system-ui,Arial" font-size="12" text-anchor="middle" opacity=".85">Phase shift</text>
+<text x="916" y="482" fill="#edf2f7" font-family="system-ui,Arial" font-size="12" text-anchor="middle" opacity=".85">Jitter ±4 ms</text>
+<text x="1030.5" y="482" fill="#edf2f7" font-family="system-ui,Arial" font-size="12" text-anchor="middle" opacity=".85">Jitter ±10 ms</text>
+<text x="1145" y="482" fill="#edf2f7" font-family="system-ui,Arial" font-size="12" text-anchor="middle" opacity=".85">Order scramble</text>
+<polyline fill="none" stroke="#e8a132" stroke-width="2.7"  points="687,458.5313817235351 801.5,458.5313817235351 916,401.4459791175073 1030.5,315.1102298581552 1145,183.86940626529304"/>
+<circle cx="687" cy="458.5313817235351" r="4" fill="#e8a132"/>
+<circle cx="801.5" cy="458.5313817235351" r="4" fill="#e8a132"/>
+<circle cx="916" cy="401.4459791175073" r="4" fill="#e8a132"/>
+<circle cx="1030.5" cy="315.1102298581552" r="4" fill="#e8a132"/>
+<circle cx="1145" cy="183.86940626529304" r="4" fill="#e8a132"/>
+<polyline fill="none" stroke="#969ca5" stroke-width="1.8" stroke-dasharray="8 5" points="687,374.0497496105666 801.5,374.0497496105666 916,374.0497496105666 1030.5,374.0497496105666 1145,374.0497496105666"/>
+<circle cx="687" cy="374.0497496105666" r="3" fill="#969ca5"/>
+<circle cx="801.5" cy="374.0497496105666" r="3" fill="#969ca5"/>
+<circle cx="916" cy="374.0497496105666" r="3" fill="#969ca5"/>
+<circle cx="1030.5" cy="374.0497496105666" r="3" fill="#969ca5"/>
+<circle cx="1145" cy="374.0497496105666" r="3" fill="#969ca5"/>
+<polyline fill="none" stroke="#4bd9c9" stroke-width="2.7"  points="687,457.4436788035886 801.5,457.4436788035886 916,388.6384947596005 1030.5,269.83384365217444 1145,180.85765252594769"/>
+<circle cx="687" cy="457.4436788035886" r="4" fill="#4bd9c9"/>
+<circle cx="801.5" cy="457.4436788035886" r="4" fill="#4bd9c9"/>
+<circle cx="916" cy="388.6384947596005" r="4" fill="#4bd9c9"/>
+<circle cx="1030.5" cy="269.83384365217444" r="4" fill="#4bd9c9"/>
+<circle cx="1145" cy="180.85765252594769" r="4" fill="#4bd9c9"/>
+<polyline fill="none" stroke="#d0d4da" stroke-width="1.8" stroke-dasharray="2 4" points="687,374.0497496105666 801.5,374.0497496105666 916,374.0497496105666 1030.5,374.0497496105666 1145,374.0497496105666"/>
+<circle cx="687" cy="374.0497496105666" r="3" fill="#d0d4da"/>
+<circle cx="801.5" cy="374.0497496105666" r="3" fill="#d0d4da"/>
+<circle cx="916" cy="374.0497496105666" r="3" fill="#d0d4da"/>
+<circle cx="1030.5" cy="374.0497496105666" r="3" fill="#d0d4da"/>
+<circle cx="1145" cy="374.0497496105666" r="3" fill="#d0d4da"/>
+<polyline fill="none" stroke="#7f9df5" stroke-width="2.7"  points="687,382.60315293761295 801.5,382.2561936282707 916,382.15228032315355 1030.5,380.8429466440932 1145,373.63365884584243"/>
+<circle cx="687" cy="382.60315293761295" r="4" fill="#7f9df5"/>
+<circle cx="801.5" cy="382.2561936282707" r="4" fill="#7f9df5"/>
+<circle cx="916" cy="382.15228032315355" r="4" fill="#7f9df5"/>
+<circle cx="1030.5" cy="380.8429466440932" r="4" fill="#7f9df5"/>
+<circle cx="1145" cy="373.63365884584243" r="4" fill="#7f9df5"/>
+<polyline fill="none" stroke="#da9ebc" stroke-width="2.7" stroke-dasharray="5 5" points="687,458.7537583541658 801.5,458.7537583541658 916,414.53006813662336 1030.5,281.6640824151357 1145,173.85632764582124"/>
+<circle cx="687" cy="458.7537583541658" r="4" fill="#da9ebc"/>
+<circle cx="801.5" cy="458.7537583541658" r="4" fill="#da9ebc"/>
+<circle cx="916" cy="414.53006813662336" r="4" fill="#da9ebc"/>
+<circle cx="1030.5" cy="281.6640824151357" r="4" fill="#da9ebc"/>
+<circle cx="1145" cy="173.85632764582124" r="4" fill="#da9ebc"/>
+<line x1="58" x2="84" y1="531" y2="531" stroke="#e8a132" stroke-width="3"/>
+<text x="93" y="535" fill="#edf2f7" font-family="system-ui,Arial" font-size="15">LIF + context</text>
+<line x1="442" x2="468" y1="531" y2="531" stroke="#969ca5" stroke-width="3"/>
+<text x="477" y="535" fill="#edf2f7" font-family="system-ui,Arial" font-size="15">LIF reset</text>
+<line x1="826" x2="852" y1="531" y2="531" stroke="#4bd9c9" stroke-width="3"/>
+<text x="861" y="535" fill="#edf2f7" font-family="system-ui,Arial" font-size="15">Analog leaky</text>
+<line x1="58" x2="84" y1="563" y2="563" stroke="#d0d4da" stroke-width="3"/>
+<text x="93" y="567" fill="#edf2f7" font-family="system-ui,Arial" font-size="15">Count only</text>
+<line x1="442" x2="468" y1="563" y2="563" stroke="#7f9df5" stroke-width="3"/>
+<text x="477" y="567" fill="#edf2f7" font-family="system-ui,Arial" font-size="15">Absolute bins</text>
+<line x1="826" x2="852" y1="563" y2="563" stroke="#da9ebc" stroke-width="3"/>
+<text x="861" y="567" fill="#edf2f7" font-family="system-ui,Arial" font-size="15">Order oracle</text>
+<text x="54" y="630" fill="#edf2f7" font-family="system-ui,Arial" font-size="15" opacity=".85">No LIF-specific accuracy gain: analog and absolute-bin baselines match clean/phase performance; jitter hurts LIF more.</text>
+</svg>
